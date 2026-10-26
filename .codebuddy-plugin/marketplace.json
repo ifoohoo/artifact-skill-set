@@ -4,18 +4,18 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261024015600",
+  "version": "20261026134450",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-chain-assistant",
-        "ref": "artifact-chain-assistant-v1.1.0",
-        "sha": "a74041897b7c5bdffb05e355968a33e5327326be"
+        "ref": "artifact-chain-assistant-v1.2.0",
+        "sha": "87794ef7b0dce01cf3bb46e6d866282e4303fce5"
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "name": "e2e-test",
