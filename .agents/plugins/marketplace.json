@@ -19,6 +19,20 @@
       "category": "Productivity"
     },
     {
+      "name": "artifact-user-story",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ifoohoo/artifact-user-story",
+        "ref": "refs/tags/v0.1.0",
+        "sha": "f4ac4cde947378c948fdec6e025c6d613969e91c"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "e2e-test",
       "source": {
         "source": "url",

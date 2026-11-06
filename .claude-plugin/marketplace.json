@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261026134450",
+  "version": "20261106234453",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
@@ -16,6 +16,17 @@
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
       "version": "1.2.0"
+    },
+    {
+      "name": "artifact-user-story",
+      "source": {
+        "source": "github",
+        "repo": "ifoohoo/artifact-user-story",
+        "ref": "v0.1.0",
+        "sha": "f4ac4cde947378c948fdec6e025c6d613969e91c"
+      },
+      "description": "User story authoring with registry-selected Chinese editing",
+      "version": "0.1.0"
     },
     {
       "name": "e2e-test",

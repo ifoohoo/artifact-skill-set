@@ -4,7 +4,7 @@
 
 这是 Artifact 聚合产品线面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex 和 Kimi Code 的插件市场。
 
-**市场版本：** `20261026134450`
+**市场版本：** `20261106234453`
 
 **作者：** 广州市风荷科技有限公司
 
@@ -68,6 +68,7 @@ git config --global --unset-all \
 | 插件 | 版本 | 源仓库 | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | artifact-chain-assistant | 1.2.0 | `ifoohoo/artifact-chain-assistant` | ✓ | ✓ | ✓ | ✓ |
+| artifact-user-story | 0.1.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | e2e-test | 0.2.1 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
 | flow-architect | 0.6.1 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
@@ -86,6 +87,6 @@ git config --global --unset-all \
 
 ## 关于这个市场
 
-- 当前收录：`artifact-chain-assistant`、`e2e-test`、`flow-architect`。各平台是否可用，以表格为准。
+- 当前收录：`artifact-chain-assistant`、`artifact-user-story`、`e2e-test`、`flow-architect`。各平台是否可用，以表格为准。
 - 每个插件的版本以自身仓库中的清单和 Git Tag 为准，本市场只引用已经核验的发布坐标。
 - 采用 MIT 许可证，详见 [LICENSE](LICENSE)。

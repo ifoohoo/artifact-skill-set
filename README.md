@@ -4,7 +4,7 @@
 
 Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code.
 
-**Marketplace version:** `20261026134450`
+**Marketplace version:** `20261106234453`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -68,6 +68,7 @@ git config --global --unset-all \
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | artifact-chain-assistant | 1.2.0 | `ifoohoo/artifact-chain-assistant` | ✓ | ✓ | ✓ | ✓ |
+| artifact-user-story | 0.1.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | e2e-test | 0.2.1 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
 | flow-architect | 0.6.1 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
@@ -89,6 +90,6 @@ The following published npm packages are part of the Artifact product line, but 
 **artifact-skill-set** is the public marketplace index of AI IDE plugin/skill packages maintained by 广州市风荷科技有限公司, targeting Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code.
 
 - Add the marketplace with the commands above, then install individual plugins through each platform's plugin manager.
-- Currently distributed: `artifact-chain-assistant`, `e2e-test`, `flow-architect`. See the table for per-platform availability.
+- Currently distributed: `artifact-chain-assistant`, `artifact-user-story`, `e2e-test`, `flow-architect`. See the table for per-platform availability.
 - Each plugin's version authority lives in its own repository (self-contained manifests and git tags); this index only references them.
 - Licensed under MIT — see [LICENSE](LICENSE).
