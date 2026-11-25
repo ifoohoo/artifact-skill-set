@@ -2,15 +2,17 @@
 
 [English](README.md)
 
-这是 Artifact 聚合产品线面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex 和 Kimi Code 的插件市场。
+Artifact 产品线面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex、Kimi Code 与 Qoder 的统一技能族插件市场。
 
-**市场版本：** `20261106234453`
+**市场版本：** `20261125212500`
 
 **作者：** 广州市风荷科技有限公司
 
-这个仓库只存放市场清单。每个插件的实现、版本和发布记录都在各自的仓库中维护。
+本仓库只存放多平台市场索引清单；各技能族插件的实现代码、版本号与发布标签均在其各自源仓库中独立维护。
 
 ## 添加市场
+
+在所用宿主环境中执行对应命令，即可接入本市场：
 
 | 平台 | 命令 |
 | --- | --- |
@@ -18,10 +20,11 @@
 | CodeBuddy / WorkBuddy | `/plugin marketplace add ifoohoo/artifact-skill-set` |
 | OpenAI Codex | `codex plugin marketplace add ifoohoo/artifact-skill-set` |
 | Kimi Code | `/plugins marketplace https://raw.githubusercontent.com/ifoohoo/artifact-skill-set/main/kimi-marketplace.json` |
+| Qoder | `qodercli plugin marketplace add ifoohoo/artifact-skill-set --scope user` |
 
 ## 使用 HTTPS，不走 SSH
 
-Claude Code 默认会通过 SSH 解析 GitHub 的 `owner/repo` 简写，本市场中使用 `source: "github"` 的插件也一样。如果本机没有配置 GitHub 账号、SSH 密钥或 SSH Agent，请在启动 Claude Code **之前**设置下面的环境变量，强制使用 HTTPS：
+Claude Code 默认通过 SSH 解析 GitHub 的 `owner/repo` 简写，本市场中使用 `source: "github"` 的插件条目也遵循这一规则。如果本机未配置 GitHub 账号、SSH 密钥或 SSH Agent，请在启动 Claude Code **之前**设置以下环境变量，强制改走 HTTPS 拉取：
 
 - **macOS / Linux：** `export CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`
 - **Windows PowerShell：** `$env:CLAUDE_CODE_PLUGIN_PREFER_HTTPS='1'`
@@ -32,9 +35,9 @@ Claude Code 默认会通过 SSH 解析 GitHub 的 `owner/repo` 简写，本市�
 /plugin marketplace add https://github.com/ifoohoo/artifact-skill-set.git
 ```
 
-设置该环境变量后，通过 `owner/repo` 简写安装插件时也会改用 HTTPS。公开仓库通过 HTTPS 拉取，不需要登录 GitHub。
+设置该环境变量后，后续通过 `owner/repo` 简写安装具体插件时也会走 HTTPS；拉取公开仓库无需登录 GitHub。
 
-> 如果 Git 仍然把 HTTPS 改写成 SSH，请检查本机的 `url.*.insteadOf` 配置。
+> 如果设置后 Git 仍然把 HTTPS 地址改写成 SSH，请检查本机 Git 配置中的 `url.*.insteadOf` 规则。
 
 ## 国内用户下载加速方式
 
@@ -46,17 +49,17 @@ git config --global \
   "https://github.com/ifoohoo/"
 ```
 
-配置以后照常使用上面的安装命令即可。Git 只会在本机改写实际下载地址，市场清单和插件清单里记录的 GitHub 仓库地址不会改变。
+配置完成后，照常执行上方的添加市场与安装命令即可。Git 只会在本机改写实际下载地址，市场清单和插件清单里记录的权威 GitHub 仓库坐标不会改变。
 
-> **请注意：** 本站技能最终以 GitHub 上由 `ifoohoo` 维护的仓库为准。`ghfast.top` 是第三方下载代理，不是本站维护的镜像，也不参与版本发布。这种方式只适合公开仓库的只读拉取；不要通过代理访问私有仓库，也不要向代理发送 GitHub Token、密码等凭证。第三方代理可能中断服务或出现缓存延迟；市场仍以插件的 Git Tag 和完整 Commit SHA 核对版本，取不到对应提交时应停止安装。
+> **安全与核验说明：** 本站技能最终以 GitHub 上由 `ifoohoo` 维护的仓库为准。`ghfast.top` 是第三方下载代理，并非本站维护的官方镜像，也不参与版本发布。该方式仅限公开仓库的只读拉取；不要通过代理访问私有仓库，也不要向代理发送 GitHub Token、密码等敏感凭证。若第三方代理中断服务或缓存滞后，市场仍按插件的 Git Tag 和完整 Commit SHA 核对版本，取不到对应提交时请停止安装。
 
-查看当前 URL 改写配置：
+查看本机当前生效的 URL 改写配置：
 
 ```bash
 git config --global --get-regexp '^url\..*\.insteadof$'
 ```
 
-不再需要代理时，可以删除这项配置：
+网络恢复直连或不再需要代理时，可执行以下命令删除这项配置：
 
 ```bash
 git config --global --unset-all \
@@ -67,26 +70,39 @@ git config --global --unset-all \
 
 | 插件 | 版本 | 源仓库 | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| artifact-chain-assistant | 1.2.0 | `ifoohoo/artifact-chain-assistant` | ✓ | ✓ | ✓ | ✓ |
-| artifact-user-story | 0.1.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.1 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
-| flow-architect | 0.6.1 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
+| artifact-chain-assistant | 1.2.1 | `ifoohoo/artifact-chain-assistant` · [在线文档](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
+| artifact-user-story | 0.1.1 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
+| cost-modeler | 0.1.4 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
+| e2e-test | 0.2.2 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| flow-architect | 0.6.2 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
-“✓”表示该插件已进入对应平台的市场清单，“—”表示没有进入。是否分发只看真源中的 `platforms` 开关；CodeBuddy/WorkBuddy 即使可以回退读取 `.claude-plugin/plugin.json`，也不会因此自动开启分发。
+表中“✓”表示该插件已写入对应平台的市场清单，“—”表示未向该平台分发。是否分发只看事实源中的 `platforms` 显式开关；即使 CodeBuddy/WorkBuddy 支持回退读取 `.claude-plugin/plugin.json`，也不会在开关关闭时自动开启分发。
 
-添加市场后，请使用对应平台的插件管理器安装具体插件。例如在 Claude Code 中执行 `/plugin install <name>@artifact-skill-set`。
+添加市场后，请使用所用宿主的插件管理器安装所需插件，例如在 Claude Code 中执行 `/plugin install <name>@artifact-skill-set`。
+
+在 Qoder 中可复用 Claude 市场清单安装技能插件（`qodercli plugin install <name>@artifact-skill-set --scope user --json`）；Qoder 仅加载 `skills/` 技能目录，不承诺兼容 Claude 专属 commands 或 hooks；当前在 `supportedHosts` 声明支持 `qoder` 的插件有 `artifact-chain-assistant`。
+
+## Google Antigravity 直装指引
+
+Google Antigravity 通过官方中心目录管理插件，第三方技能族插件可直接将对应发布标签克隆至 `~/.gemini/config/plugins/<插件名>` 由宿主自动识别加载：
+
+- `artifact-chain-assistant`（`1.2.1`）：`git clone --branch artifact-chain-assistant-v1.2.1 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
+- `artifact-user-story`（`0.1.1`）：`git clone --branch v0.1.1 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
+- `cost-modeler`（`0.1.4`）：`git clone --branch cost-modeler-v0.1.4 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
+- `e2e-test`（`0.2.2`）：`git clone --branch v0.2.2 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `flow-architect`（`0.6.2`）：`git clone --branch v0.6.2 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## 基础组件
 
-下面这些已经发布的 npm 包属于 Artifact 产品线，但不是市场插件，因此不会出现在任何平台的插件清单里。目标项目需要时直接安装。“相关插件”表示工作流上的集成关系，不表示该插件封装了表中所列 npm 版本；各插件自行声明它所兼容的依赖版本。
+下列已发布的 npm 包属于 Artifact 产品线的基础组件，不是 IDE 市场插件，因此不会进入任何平台的插件清单。目标项目有需要时请直接按 npm 包安装。表中的“相关插件”仅说明工作流上的协同关系，不代表该插件封装了表中所列的 npm 版本；各插件独立声明自身兼容的依赖版本。
 
 | 基础组件 | 已发布版本 | npm 包 | Git 标签 | 提交 SHA | 相关插件 | 定位 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `agent-method-registry` | `0.3.0` | [agent-method-registry@0.3.0](https://www.npmjs.com/package/agent-method-registry/v/0.3.0) | [`agent-method-registry-v0.3.0`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.0) | [`e0ef16e8e75901cf9269c6c9487fc6a721c9d8b6`](https://github.com/ifoohoo/agent-method-registry/commit/e0ef16e8e75901cf9269c6c9487fc6a721c9d8b6) | `artifact-chain-assistant` | 提供确定性的方法目录解析、提供方验证、绑定和诊断能力的库与命令行工具。 独立使用 Registry 时直接安装这个 npm 包。artifact-chain-assistant 具备 Registry 支撑的路由能力，但它自身使用的依赖版本不由这张表决定。 |
-| `artifact-graph` | `1.2.0` | [artifact-graph@1.2.0](https://www.npmjs.com/package/artifact-graph/v/1.2.0) | [`artifact-graph-v1.2.0`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.0) | [`edef84a7637e03dcbbf6660014de045ab5ddbd7e`](https://github.com/ifoohoo/artifact-graph/commit/edef84a7637e03dcbbf6660014de045ab5ddbd7e) | `artifact-chain-assistant` | 用于扫描、查询、校验和版本锁的 Git 原生制品图运行时与命令行工具。 在目标项目中安装这个 npm 包。artifact-chain-assistant 提供相关工作流指导，并独立声明它所兼容的运行时版本。 |
+| `agent-method-registry` | `0.3.1` | [agent-method-registry@0.3.1](https://www.npmjs.com/package/agent-method-registry/v/0.3.1) | [`agent-method-registry-v0.3.1`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.1) | [`71e09f4d0661dcbace190bb774aac064b8edf266`](https://github.com/ifoohoo/agent-method-registry/commit/71e09f4d0661dcbace190bb774aac064b8edf266) | `artifact-chain-assistant` | 提供确定性方法目录解析、提供方核验、项目覆盖绑定与环境诊断的程序库及命令行工具。 单独接入方法注册表时请直接安装此 npm 包；artifact-chain-assistant 虽支持基于注册表的方法路由，但其依赖版本由插件自身独立管理。 |
+| `artifact-graph` | `1.2.1` | [artifact-graph@1.2.1](https://www.npmjs.com/package/artifact-graph/v/1.2.1) | [`artifact-graph-v1.2.1`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.1) | [`403fe4a7780cd0717249702c50e9a2e81ed0ce8f`](https://github.com/ifoohoo/artifact-graph/commit/403fe4a7780cd0717249702c50e9a2e81ed0ce8f) | `artifact-chain-assistant` | Git 原生的制品图运行时与命令行工具，负责制品扫描、关系查询、完整性校验与追溯版本锁管理。 请在目标项目中直接安装此 npm 包；artifact-chain-assistant 负责配套工作流引导，并独立声明自身兼容的运行时版本。 |
 
 ## 关于这个市场
 
-- 当前收录：`artifact-chain-assistant`、`artifact-user-story`、`e2e-test`、`flow-architect`。各平台是否可用，以表格为准。
-- 每个插件的版本以自身仓库中的清单和 Git Tag 为准，本市场只引用已经核验的发布坐标。
-- 采用 MIT 许可证，详见 [LICENSE](LICENSE)。
+- 当前收录：`artifact-chain-assistant`、`artifact-user-story`、`cost-modeler`、`e2e-test`、`flow-architect`。各平台的具体开放范围以上表为准。
+- 每个插件的版本权威归属自身仓库的清单与不可变 Git Tag，本市场仅引用已完成核验的发布坐标。
+- 采用 MIT 许可证发布，详见 [LICENSE](LICENSE)。

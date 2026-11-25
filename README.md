@@ -2,9 +2,9 @@
 
 [简体中文](README.zh-CN.md)
 
-Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code.
+Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder.
 
-**Marketplace version:** `20261106234453`
+**Marketplace version:** `20261125212500`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -18,6 +18,7 @@ This repository contains only the marketplace manifests — plugin implementatio
 | CodeBuddy / WorkBuddy | `/plugin marketplace add ifoohoo/artifact-skill-set` |
 | OpenAI Codex | `codex plugin marketplace add ifoohoo/artifact-skill-set` |
 | Kimi Code | `/plugins marketplace https://raw.githubusercontent.com/ifoohoo/artifact-skill-set/main/kimi-marketplace.json` |
+| Qoder | `qodercli plugin marketplace add ifoohoo/artifact-skill-set --scope user` |
 
 ## Using HTTPS instead of SSH
 
@@ -67,14 +68,27 @@ git config --global --unset-all \
 
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| artifact-chain-assistant | 1.2.0 | `ifoohoo/artifact-chain-assistant` | ✓ | ✓ | ✓ | ✓ |
-| artifact-user-story | 0.1.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.1 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
-| flow-architect | 0.6.1 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
+| artifact-chain-assistant | 1.2.1 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
+| artifact-user-story | 0.1.1 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
+| cost-modeler | 0.1.4 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
+| e2e-test | 0.2.2 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| flow-architect | 0.6.2 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
 "✓" means the plugin is listed in that platform's manifest; "—" means it is not. The `platforms` field in the source is the sole explicit distribution switch; CodeBuddy/WorkBuddy's official fallback to `.claude-plugin/plugin.json` does not change distribution status.
 
 After adding the marketplace, install plugins with your platform's plugin manager (e.g. `/plugin install <name>@artifact-skill-set` in Claude Code).
+
+For Qoder, install skills-only plugins through the shared Claude marketplace manifest via `qodercli plugin install <name>@artifact-skill-set --scope user --json` (loads `skills/` only without claiming Claude command or hook compatibility; plugins declaring `qoder` in `supportedHosts`: `artifact-chain-assistant`).
+
+## Google Antigravity Direct Installation
+
+Google Antigravity manages plugins through its official central directory. Third-party skill-family plugins can be cloned directly from their release tag into `~/.gemini/config/plugins/<plugin-name>` for automatic host discovery:
+
+- `artifact-chain-assistant` (`1.2.1`): `git clone --branch artifact-chain-assistant-v1.2.1 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
+- `artifact-user-story` (`0.1.1`): `git clone --branch v0.1.1 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
+- `cost-modeler` (`0.1.4`): `git clone --branch cost-modeler-v0.1.4 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
+- `e2e-test` (`0.2.2`): `git clone --branch v0.2.2 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `flow-architect` (`0.6.2`): `git clone --branch v0.6.2 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## Foundation components
 
@@ -82,14 +96,14 @@ The following published npm packages are part of the Artifact product line, but 
 
 | Foundation component | Published version | npm package | Git tag | Commit SHA | Related plugin | Role |
 | --- | --- | --- | --- | --- | --- | --- |
-| `agent-method-registry` | `0.3.0` | [agent-method-registry@0.3.0](https://www.npmjs.com/package/agent-method-registry/v/0.3.0) | [`agent-method-registry-v0.3.0`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.0) | [`e0ef16e8e75901cf9269c6c9487fc6a721c9d8b6`](https://github.com/ifoohoo/agent-method-registry/commit/e0ef16e8e75901cf9269c6c9487fc6a721c9d8b6) | `artifact-chain-assistant` | Deterministic method catalog resolution, provider verification, binding, and diagnostics library and CLI. Use this npm package directly for standalone registry work. artifact-chain-assistant has Registry-backed routing, but governs its own dependency version independently of this listing. |
-| `artifact-graph` | `1.2.0` | [artifact-graph@1.2.0](https://www.npmjs.com/package/artifact-graph/v/1.2.0) | [`artifact-graph-v1.2.0`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.0) | [`edef84a7637e03dcbbf6660014de045ab5ddbd7e`](https://github.com/ifoohoo/artifact-graph/commit/edef84a7637e03dcbbf6660014de045ab5ddbd7e) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
+| `agent-method-registry` | `0.3.1` | [agent-method-registry@0.3.1](https://www.npmjs.com/package/agent-method-registry/v/0.3.1) | [`agent-method-registry-v0.3.1`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.1) | [`71e09f4d0661dcbace190bb774aac064b8edf266`](https://github.com/ifoohoo/agent-method-registry/commit/71e09f4d0661dcbace190bb774aac064b8edf266) | `artifact-chain-assistant` | Deterministic method catalog resolution, provider verification, binding, and diagnostics library and CLI. Use this npm package directly for standalone registry work. artifact-chain-assistant has Registry-backed routing, but governs its own dependency version independently of this listing. |
+| `artifact-graph` | `1.2.1` | [artifact-graph@1.2.1](https://www.npmjs.com/package/artifact-graph/v/1.2.1) | [`artifact-graph-v1.2.1`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.1) | [`403fe4a7780cd0717249702c50e9a2e81ed0ce8f`](https://github.com/ifoohoo/artifact-graph/commit/403fe4a7780cd0717249702c50e9a2e81ed0ce8f) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
 
 ## About this marketplace
 
-**artifact-skill-set** is the public marketplace index of AI IDE plugin/skill packages maintained by 广州市风荷科技有限公司, targeting Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code.
+**artifact-skill-set** is the public marketplace index of Artifact skill-family plugins maintained by 广州市风荷科技有限公司, targeting Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder (via the shared Claude marketplace manifest).
 
 - Add the marketplace with the commands above, then install individual plugins through each platform's plugin manager.
-- Currently distributed: `artifact-chain-assistant`, `artifact-user-story`, `e2e-test`, `flow-architect`. See the table for per-platform availability.
+- Currently distributed: `artifact-chain-assistant`, `artifact-user-story`, `cost-modeler`, `e2e-test`, `flow-architect`. See the table for per-platform availability.
 - Each plugin's version authority lives in its own repository (self-contained manifests and git tags); this index only references them.
 - Licensed under MIT — see [LICENSE](LICENSE).

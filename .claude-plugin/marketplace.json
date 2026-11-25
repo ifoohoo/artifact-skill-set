@@ -1,54 +1,66 @@
 {
   "name": "artifact-skill-set",
-  "description": "Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, and Kimi Code",
+  "description": "Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder",
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261106234453",
+  "version": "20261125212500",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-chain-assistant",
-        "ref": "artifact-chain-assistant-v1.2.0",
-        "sha": "87794ef7b0dce01cf3bb46e6d866282e4303fce5"
+        "ref": "artifact-chain-assistant-v1.2.1",
+        "sha": "7470b66918b445fd5c7f3a954e69e44a067a08e4"
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "name": "artifact-user-story",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-user-story",
-        "ref": "v0.1.0",
-        "sha": "f4ac4cde947378c948fdec6e025c6d613969e91c"
+        "ref": "v0.1.1",
+        "sha": "baf068bef13f3e811c36040f3adc99b53dfa8723"
       },
       "description": "User story authoring with registry-selected Chinese editing",
-      "version": "0.1.0"
+      "version": "0.1.1"
+    },
+    {
+      "name": "cost-modeler",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ifoohoo/cost-modeler.git",
+        "path": "dist/claude/cost-modeler",
+        "ref": "cost-modeler-v0.1.4",
+        "sha": "c74c5a5d93585dbdc6edd012d6795f42385b28a5"
+      },
+      "description": "Software cost modeling workbook validation and fact-guided filling skills for Claude Code, OpenAI Codex, WorkBuddy, Grok, and Google Antigravity.",
+      "version": "0.1.4"
     },
     {
       "name": "e2e-test",
       "source": {
         "source": "github",
         "repo": "ifoohoo/e2e-test",
-        "ref": "v0.2.1",
-        "sha": "258e853b3abc91c8c20f2904bc6be030b563cb9f"
+        "ref": "v0.2.2",
+        "sha": "809e273158d38b231b9059812c5209eff83c291f"
       },
       "description": "Framework-neutral E2E specification skill family: stable help/default/author/review/repair core with CANDIDATE_QUALIFIED status; experimental browser extensions; provider defaults to NOT_ENABLED and requires explicit project binding.",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "name": "flow-architect",
       "source": {
         "source": "github",
         "repo": "ifoohoo/flow-architect",
-        "ref": "v0.6.1",
-        "sha": "ba098f4940d6676f078ee123d9dfe8328967648b"
+        "ref": "v0.6.2",
+        "sha": "4dab71e119441fc323d28bf14c2c6896213de39c"
       },
       "description": "Process architecture review, draft, and meeting package skill family",
-      "version": "0.6.1"
+      "version": "0.6.2"
     }
   ]
 }
