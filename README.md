@@ -4,7 +4,7 @@
 
 Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder.
 
-**Marketplace version:** `20261128194100`
+**Marketplace version:** `20261129032800`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -69,7 +69,7 @@ git config --global --unset-all \
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | artifact-chain-assistant | 1.2.3 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
-| artifact-user-story | 0.1.1 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
+| artifact-user-story | 0.1.2 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | cost-modeler | 0.1.6 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
 | e2e-test | 0.2.3 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
 | flow-architect | 0.6.3 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
@@ -85,7 +85,7 @@ For Qoder, install skills-only plugins through the shared Claude marketplace man
 Google Antigravity manages plugins through its official central directory. Third-party skill-family plugins can be cloned directly from their release tag into `~/.gemini/config/plugins/<plugin-name>` for automatic host discovery:
 
 - `artifact-chain-assistant` (`1.2.3`): `git clone --branch artifact-chain-assistant-v1.2.3 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
-- `artifact-user-story` (`0.1.1`): `git clone --branch v0.1.1 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
+- `artifact-user-story` (`0.1.2`): `git clone --branch v0.1.2 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
 - `cost-modeler` (`0.1.6`): `git clone --branch cost-modeler-v0.1.6 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
 - `e2e-test` (`0.2.3`): `git clone --branch v0.2.3 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
 - `flow-architect` (`0.6.3`): `git clone --branch v0.6.3 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`

@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/artifact-user-story",
-        "ref": "refs/tags/v0.1.1",
-        "sha": "baf068bef13f3e811c36040f3adc99b53dfa8723"
+        "ref": "refs/tags/v0.1.2",
+        "sha": "54eb627e81b3d9934b749dffee8bce3484d79ee9"
       },
       "policy": {
         "installation": "AVAILABLE",

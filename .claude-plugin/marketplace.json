@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261128194100",
+  "version": "20261129032800",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
@@ -22,11 +22,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-user-story",
-        "ref": "v0.1.1",
-        "sha": "baf068bef13f3e811c36040f3adc99b53dfa8723"
+        "ref": "v0.1.2",
+        "sha": "54eb627e81b3d9934b749dffee8bce3484d79ee9"
       },
-      "description": "User story authoring with registry-selected Chinese editing",
-      "version": "0.1.1"
+      "description": "面向角色、行动与可测验收条件的用户故事编写技能族，通过 agent-method-registry 调用中文表达方法并支持集合索引与专业阅读投影",
+      "version": "0.1.2"
     },
     {
       "name": "cost-modeler",
