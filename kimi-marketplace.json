@@ -3,7 +3,7 @@
   "plugins": [
     {
       "id": "artifact-chain-assistant",
-      "source": "https://github.com/ifoohoo/artifact-chain-assistant/commit/7470b66918b445fd5c7f3a954e69e44a067a08e4"
+      "source": "https://github.com/ifoohoo/artifact-chain-assistant/commit/dd972dee9e9622fb880f17d1f7f6dfaa4eaa3099"
     }
   ]
 }

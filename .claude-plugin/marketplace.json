@@ -4,18 +4,18 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261125212500",
+  "version": "20261128194100",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-chain-assistant",
-        "ref": "artifact-chain-assistant-v1.2.1",
-        "sha": "7470b66918b445fd5c7f3a954e69e44a067a08e4"
+        "ref": "artifact-chain-assistant-v1.2.3",
+        "sha": "dd972dee9e9622fb880f17d1f7f6dfaa4eaa3099"
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
-      "version": "1.2.1"
+      "version": "1.2.3"
     },
     {
       "name": "artifact-user-story",
@@ -34,33 +34,33 @@
         "source": "git-subdir",
         "url": "https://github.com/ifoohoo/cost-modeler.git",
         "path": "dist/claude/cost-modeler",
-        "ref": "cost-modeler-v0.1.4",
-        "sha": "c74c5a5d93585dbdc6edd012d6795f42385b28a5"
+        "ref": "cost-modeler-v0.1.6",
+        "sha": "c35557f582327502bc5bcc3682e75ca53496832c"
       },
       "description": "Software cost modeling workbook validation and fact-guided filling skills for Claude Code, OpenAI Codex, WorkBuddy, Grok, and Google Antigravity.",
-      "version": "0.1.4"
+      "version": "0.1.6"
     },
     {
       "name": "e2e-test",
       "source": {
         "source": "github",
         "repo": "ifoohoo/e2e-test",
-        "ref": "v0.2.2",
-        "sha": "809e273158d38b231b9059812c5209eff83c291f"
+        "ref": "v0.2.3",
+        "sha": "32e9bcc61c2096e6f2b3c0faccd1ebfccdd56a84"
       },
       "description": "Framework-neutral E2E specification skill family: stable help/default/author/review/repair core with CANDIDATE_QUALIFIED status; experimental browser extensions; provider defaults to NOT_ENABLED and requires explicit project binding.",
-      "version": "0.2.2"
+      "version": "0.2.3"
     },
     {
       "name": "flow-architect",
       "source": {
         "source": "github",
         "repo": "ifoohoo/flow-architect",
-        "ref": "v0.6.2",
-        "sha": "4dab71e119441fc323d28bf14c2c6896213de39c"
+        "ref": "v0.6.3",
+        "sha": "5f46894341dc9543dae37618aa7776ac1e2824df"
       },
       "description": "Process architecture review, draft, and meeting package skill family",
-      "version": "0.6.2"
+      "version": "0.6.3"
     }
   ]
 }

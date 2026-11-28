@@ -4,7 +4,7 @@
 
 Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder.
 
-**Marketplace version:** `20261125212500`
+**Marketplace version:** `20261128194100`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -68,11 +68,11 @@ git config --global --unset-all \
 
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| artifact-chain-assistant | 1.2.1 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
+| artifact-chain-assistant | 1.2.3 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
 | artifact-user-story | 0.1.1 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
-| cost-modeler | 0.1.4 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.2 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
-| flow-architect | 0.6.2 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
+| cost-modeler | 0.1.6 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
+| e2e-test | 0.2.3 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| flow-architect | 0.6.3 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
 "✓" means the plugin is listed in that platform's manifest; "—" means it is not. The `platforms` field in the source is the sole explicit distribution switch; CodeBuddy/WorkBuddy's official fallback to `.claude-plugin/plugin.json` does not change distribution status.
 
@@ -84,11 +84,11 @@ For Qoder, install skills-only plugins through the shared Claude marketplace man
 
 Google Antigravity manages plugins through its official central directory. Third-party skill-family plugins can be cloned directly from their release tag into `~/.gemini/config/plugins/<plugin-name>` for automatic host discovery:
 
-- `artifact-chain-assistant` (`1.2.1`): `git clone --branch artifact-chain-assistant-v1.2.1 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
+- `artifact-chain-assistant` (`1.2.3`): `git clone --branch artifact-chain-assistant-v1.2.3 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
 - `artifact-user-story` (`0.1.1`): `git clone --branch v0.1.1 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
-- `cost-modeler` (`0.1.4`): `git clone --branch cost-modeler-v0.1.4 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
-- `e2e-test` (`0.2.2`): `git clone --branch v0.2.2 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
-- `flow-architect` (`0.6.2`): `git clone --branch v0.6.2 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
+- `cost-modeler` (`0.1.6`): `git clone --branch cost-modeler-v0.1.6 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
+- `e2e-test` (`0.2.3`): `git clone --branch v0.2.3 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `flow-architect` (`0.6.3`): `git clone --branch v0.6.3 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## Foundation components
 
@@ -97,7 +97,7 @@ The following published npm packages are part of the Artifact product line, but 
 | Foundation component | Published version | npm package | Git tag | Commit SHA | Related plugin | Role |
 | --- | --- | --- | --- | --- | --- | --- |
 | `agent-method-registry` | `0.3.1` | [agent-method-registry@0.3.1](https://www.npmjs.com/package/agent-method-registry/v/0.3.1) | [`agent-method-registry-v0.3.1`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.1) | [`71e09f4d0661dcbace190bb774aac064b8edf266`](https://github.com/ifoohoo/agent-method-registry/commit/71e09f4d0661dcbace190bb774aac064b8edf266) | `artifact-chain-assistant` | Deterministic method catalog resolution, provider verification, binding, and diagnostics library and CLI. Use this npm package directly for standalone registry work. artifact-chain-assistant has Registry-backed routing, but governs its own dependency version independently of this listing. |
-| `artifact-graph` | `1.2.1` | [artifact-graph@1.2.1](https://www.npmjs.com/package/artifact-graph/v/1.2.1) | [`artifact-graph-v1.2.1`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.1) | [`403fe4a7780cd0717249702c50e9a2e81ed0ce8f`](https://github.com/ifoohoo/artifact-graph/commit/403fe4a7780cd0717249702c50e9a2e81ed0ce8f) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
+| `artifact-graph` | `1.2.3` | [artifact-graph@1.2.3](https://www.npmjs.com/package/artifact-graph/v/1.2.3) | [`artifact-graph-v1.2.3`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.3) | [`e6c41c390720a1f1b60b0a795f4047106a17aba9`](https://github.com/ifoohoo/artifact-graph/commit/e6c41c390720a1f1b60b0a795f4047106a17aba9) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
 
 ## About this marketplace
 
