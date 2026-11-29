@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/artifact-chain-assistant",
-        "ref": "refs/tags/artifact-chain-assistant-v1.2.3",
-        "sha": "dd972dee9e9622fb880f17d1f7f6dfaa4eaa3099"
+        "ref": "refs/tags/artifact-chain-assistant-v1.2.4",
+        "sha": "a4af9cc97f0af705db1e5430c27829844feca541"
       },
       "policy": {
         "installation": "AVAILABLE",
