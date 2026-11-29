@@ -4,29 +4,29 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261129104400",
+  "version": "20261130073011",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-chain-assistant",
-        "ref": "artifact-chain-assistant-v1.2.4",
-        "sha": "a4af9cc97f0af705db1e5430c27829844feca541"
+        "ref": "artifact-chain-assistant-v1.3.0",
+        "sha": "39ff16f0ca058a1a230cd6ce0cc025026efb033a"
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
-      "version": "1.2.4"
+      "version": "1.3.0"
     },
     {
       "name": "artifact-user-story",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-user-story",
-        "ref": "v0.1.2",
-        "sha": "54eb627e81b3d9934b749dffee8bce3484d79ee9"
+        "ref": "v0.2.0",
+        "sha": "22db8af6bf42b68656e40534c1d67bf28364a233"
       },
       "description": "面向角色、行动与可测验收条件的用户故事编写技能族，通过 agent-method-registry 调用中文表达方法并支持集合索引与专业阅读投影",
-      "version": "0.1.2"
+      "version": "0.2.0"
     },
     {
       "name": "cost-modeler",
@@ -34,33 +34,33 @@
         "source": "git-subdir",
         "url": "https://github.com/ifoohoo/cost-modeler.git",
         "path": "dist/claude/cost-modeler",
-        "ref": "cost-modeler-v0.1.6",
-        "sha": "c35557f582327502bc5bcc3682e75ca53496832c"
+        "ref": "cost-modeler-v0.1.7",
+        "sha": "1cbd7f4a8126f276284ded175ee01a2bb241136a"
       },
-      "description": "Software cost modeling workbook validation and fact-guided filling skills for Claude Code, OpenAI Codex, WorkBuddy, Grok, and Google Antigravity.",
-      "version": "0.1.6"
+      "description": "软件成本建模：成本核算表格校验与按事实填写",
+      "version": "0.1.7"
     },
     {
       "name": "e2e-test",
       "source": {
         "source": "github",
         "repo": "ifoohoo/e2e-test",
-        "ref": "v0.2.3",
-        "sha": "32e9bcc61c2096e6f2b3c0faccd1ebfccdd56a84"
+        "ref": "v0.2.4",
+        "sha": "fd83d6bebacfbf098a19da9ada4602b987480743"
       },
-      "description": "Framework-neutral E2E specification skill family: stable help/default/author/review/repair core with CANDIDATE_QUALIFIED status; experimental browser extensions; provider defaults to NOT_ENABLED and requires explicit project binding.",
-      "version": "0.2.3"
+      "description": "E2E 测试专业技能族 — 框架中立的端到端测试规格编制、审阅、修复与证明对账；核心稳定，浏览器扩展实验性，默认 NOT_ENABLED。",
+      "version": "0.2.4"
     },
     {
       "name": "flow-architect",
       "source": {
         "source": "github",
         "repo": "ifoohoo/flow-architect",
-        "ref": "v0.6.3",
-        "sha": "5f46894341dc9543dae37618aa7776ac1e2824df"
+        "ref": "v0.6.4",
+        "sha": "0570b01e899ce318e1a9b4e94b09fc8c6e1ea8d2"
       },
       "description": "Process architecture review, draft, and meeting package skill family",
-      "version": "0.6.3"
+      "version": "0.6.4"
     }
   ]
 }

@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/artifact-chain-assistant",
-        "ref": "refs/tags/artifact-chain-assistant-v1.2.4",
-        "sha": "a4af9cc97f0af705db1e5430c27829844feca541"
+        "ref": "refs/tags/artifact-chain-assistant-v1.3.0",
+        "sha": "39ff16f0ca058a1a230cd6ce0cc025026efb033a"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/artifact-user-story",
-        "ref": "refs/tags/v0.1.2",
-        "sha": "54eb627e81b3d9934b749dffee8bce3484d79ee9"
+        "ref": "refs/tags/v0.2.0",
+        "sha": "22db8af6bf42b68656e40534c1d67bf28364a233"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -38,8 +38,8 @@
         "source": "url",
         "url": "https://github.com/ifoohoo/cost-modeler",
         "path": "dist/codex/cost-modeler",
-        "ref": "refs/tags/cost-modeler-v0.1.6",
-        "sha": "c35557f582327502bc5bcc3682e75ca53496832c"
+        "ref": "refs/tags/cost-modeler-v0.1.7",
+        "sha": "1cbd7f4a8126f276284ded175ee01a2bb241136a"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -52,8 +52,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/e2e-test",
-        "ref": "refs/tags/v0.2.3",
-        "sha": "32e9bcc61c2096e6f2b3c0faccd1ebfccdd56a84"
+        "ref": "refs/tags/v0.2.4",
+        "sha": "fd83d6bebacfbf098a19da9ada4602b987480743"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -66,8 +66,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/flow-architect",
-        "ref": "refs/tags/v0.6.3",
-        "sha": "5f46894341dc9543dae37618aa7776ac1e2824df"
+        "ref": "refs/tags/v0.6.4",
+        "sha": "0570b01e899ce318e1a9b4e94b09fc8c6e1ea8d2"
       },
       "policy": {
         "installation": "AVAILABLE",

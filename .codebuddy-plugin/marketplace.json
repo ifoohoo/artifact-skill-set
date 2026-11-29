@@ -4,29 +4,29 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261129104400",
+  "version": "20261130073011",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
       "source": {
         "source": "github",
         "repo": "ifoohoo/artifact-chain-assistant",
-        "ref": "artifact-chain-assistant-v1.2.4",
-        "sha": "a4af9cc97f0af705db1e5430c27829844feca541"
+        "ref": "artifact-chain-assistant-v1.3.0",
+        "sha": "39ff16f0ca058a1a230cd6ce0cc025026efb033a"
       },
       "description": "Artifact-chain intake, review/repair/batch/audit workflows, diagnostics, hooks, and version-lock maintenance helpers.",
-      "version": "1.2.4"
+      "version": "1.3.0"
     },
     {
       "name": "e2e-test",
       "source": {
         "source": "github",
         "repo": "ifoohoo/e2e-test",
-        "ref": "v0.2.3",
-        "sha": "32e9bcc61c2096e6f2b3c0faccd1ebfccdd56a84"
+        "ref": "v0.2.4",
+        "sha": "fd83d6bebacfbf098a19da9ada4602b987480743"
       },
-      "description": "Framework-neutral E2E specification skill family: stable help/default/author/review/repair core with CANDIDATE_QUALIFIED status; experimental browser extensions; provider defaults to NOT_ENABLED and requires explicit project binding.",
-      "version": "0.2.3"
+      "description": "E2E 测试专业技能族 — 框架中立的端到端测试规格编制、审阅、修复与证明对账；核心稳定，浏览器扩展实验性，默认 NOT_ENABLED。",
+      "version": "0.2.4"
     }
   ]
 }

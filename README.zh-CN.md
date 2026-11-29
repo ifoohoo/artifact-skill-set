@@ -4,7 +4,7 @@
 
 Artifact 产品线面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex、Kimi Code 与 Qoder 的统一技能族插件市场。
 
-**市场版本：** `20261129104400`
+**市场版本：** `20261130073011`
 
 **作者：** 广州市风荷科技有限公司
 
@@ -70,11 +70,11 @@ git config --global --unset-all \
 
 | 插件 | 版本 | 源仓库 | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| artifact-chain-assistant | 1.2.4 | `ifoohoo/artifact-chain-assistant` · [在线文档](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
-| artifact-user-story | 0.1.2 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
-| cost-modeler | 0.1.6 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.3 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
-| flow-architect | 0.6.3 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
+| artifact-chain-assistant | 1.3.0 | `ifoohoo/artifact-chain-assistant` · [在线文档](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
+| artifact-user-story | 0.2.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
+| cost-modeler | 0.1.7 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
+| e2e-test | 0.2.4 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| flow-architect | 0.6.4 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
 表中“✓”表示该插件已写入对应平台的市场清单，“—”表示未向该平台分发。是否分发只看事实源中的 `platforms` 显式开关；即使 CodeBuddy/WorkBuddy 支持回退读取 `.claude-plugin/plugin.json`，也不会在开关关闭时自动开启分发。
 
@@ -86,11 +86,11 @@ git config --global --unset-all \
 
 Google Antigravity 通过官方中心目录管理插件，第三方技能族插件可直接将对应发布标签克隆至 `~/.gemini/config/plugins/<插件名>` 由宿主自动识别加载：
 
-- `artifact-chain-assistant`（`1.2.4`）：`git clone --branch artifact-chain-assistant-v1.2.4 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
-- `artifact-user-story`（`0.1.2`）：`git clone --branch v0.1.2 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
-- `cost-modeler`（`0.1.6`）：`git clone --branch cost-modeler-v0.1.6 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
-- `e2e-test`（`0.2.3`）：`git clone --branch v0.2.3 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
-- `flow-architect`（`0.6.3`）：`git clone --branch v0.6.3 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
+- `artifact-chain-assistant`（`1.3.0`）：`git clone --branch artifact-chain-assistant-v1.3.0 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
+- `artifact-user-story`（`0.2.0`）：`git clone --branch v0.2.0 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
+- `cost-modeler`（`0.1.7`）：`git clone --branch cost-modeler-v0.1.7 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
+- `e2e-test`（`0.2.4`）：`git clone --branch v0.2.4 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `flow-architect`（`0.6.4`）：`git clone --branch v0.6.4 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## 基础组件
 
@@ -98,8 +98,8 @@ Google Antigravity 通过官方中心目录管理插件，第三方技能族插�
 
 | 基础组件 | 已发布版本 | npm 包 | Git 标签 | 提交 SHA | 相关插件 | 定位 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `agent-method-registry` | `0.3.2` | [agent-method-registry@0.3.2](https://www.npmjs.com/package/agent-method-registry/v/0.3.2) | [`agent-method-registry-v0.3.2`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.2) | [`24caacca99ef5c564ea0669d7bb24656a0fc2ae5`](https://github.com/ifoohoo/agent-method-registry/commit/24caacca99ef5c564ea0669d7bb24656a0fc2ae5) | `artifact-chain-assistant` | 提供确定性方法目录解析、提供方核验、项目覆盖绑定与环境诊断的程序库及命令行工具。 单独接入方法注册表时请直接安装此 npm 包；artifact-chain-assistant 虽支持基于注册表的方法路由，但其依赖版本由插件自身独立管理。 |
-| `artifact-graph` | `1.2.4` | [artifact-graph@1.2.4](https://www.npmjs.com/package/artifact-graph/v/1.2.4) | [`artifact-graph-v1.2.4`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.2.4) | [`b92e4c5389c683d73204c0e542f9a7efad7ed3a7`](https://github.com/ifoohoo/artifact-graph/commit/b92e4c5389c683d73204c0e542f9a7efad7ed3a7) | `artifact-chain-assistant` | Git 原生的制品图运行时与命令行工具，负责制品扫描、关系查询、完整性校验与追溯版本锁管理。 请在目标项目中直接安装此 npm 包；artifact-chain-assistant 负责配套工作流引导，并独立声明自身兼容的运行时版本。 |
+| `agent-method-registry` | `0.3.3` | [agent-method-registry@0.3.3](https://www.npmjs.com/package/agent-method-registry/v/0.3.3) | [`agent-method-registry-v0.3.3`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.3) | [`9dc65db00a53a67099bc9cccb99534925f45228c`](https://github.com/ifoohoo/agent-method-registry/commit/9dc65db00a53a67099bc9cccb99534925f45228c) | `artifact-chain-assistant` | 提供确定性方法目录解析、提供方核验、项目覆盖绑定与环境诊断的程序库及命令行工具。 单独接入方法注册表时请直接安装此 npm 包；artifact-chain-assistant 虽支持基于注册表的方法路由，但其依赖版本由插件自身独立管理。 |
+| `artifact-graph` | `1.3.0` | [artifact-graph@1.3.0](https://www.npmjs.com/package/artifact-graph/v/1.3.0) | [`artifact-graph-v1.3.0`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.3.0) | [`786da73eb42e9e38053a2b057c279fec98fa5095`](https://github.com/ifoohoo/artifact-graph/commit/786da73eb42e9e38053a2b057c279fec98fa5095) | `artifact-chain-assistant` | Git 原生的制品图运行时与命令行工具，负责制品扫描、关系查询、完整性校验与追溯版本锁管理。 请在目标项目中直接安装此 npm 包；artifact-chain-assistant 负责配套工作流引导，并独立声明自身兼容的运行时版本。 |
 
 ## 关于这个市场
 
