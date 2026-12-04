@@ -4,7 +4,7 @@
   "owner": {
     "name": "ifoohoo"
   },
-  "version": "20261130073011",
+  "version": "20261204135128",
   "plugins": [
     {
       "name": "artifact-chain-assistant",
@@ -45,11 +45,11 @@
       "source": {
         "source": "github",
         "repo": "ifoohoo/e2e-test",
-        "ref": "v0.2.4",
-        "sha": "fd83d6bebacfbf098a19da9ada4602b987480743"
+        "ref": "v0.2.5",
+        "sha": "5a302d393b33b9ccc1e8dbb6d02d9c798a9db6b5"
       },
       "description": "E2E 测试专业技能族 — 框架中立的端到端测试规格编制、审阅、修复与证明对账；核心稳定，浏览器扩展实验性，默认 NOT_ENABLED。",
-      "version": "0.2.4"
+      "version": "0.2.5"
     },
     {
       "name": "flow-architect",

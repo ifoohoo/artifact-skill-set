@@ -52,8 +52,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ifoohoo/e2e-test",
-        "ref": "refs/tags/v0.2.4",
-        "sha": "fd83d6bebacfbf098a19da9ada4602b987480743"
+        "ref": "refs/tags/v0.2.5",
+        "sha": "5a302d393b33b9ccc1e8dbb6d02d9c798a9db6b5"
       },
       "policy": {
         "installation": "AVAILABLE",

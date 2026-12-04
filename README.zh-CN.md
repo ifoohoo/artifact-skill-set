@@ -4,7 +4,7 @@
 
 Artifact 产品线面向 Claude Code、CodeBuddy/WorkBuddy、OpenAI Codex、Kimi Code 与 Qoder 的统一技能族插件市场。
 
-**市场版本：** `20261130073011`
+**市场版本：** `20261204135128`
 
 **作者：** 广州市风荷科技有限公司
 
@@ -73,7 +73,7 @@ git config --global --unset-all \
 | artifact-chain-assistant | 1.3.0 | `ifoohoo/artifact-chain-assistant` · [在线文档](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
 | artifact-user-story | 0.2.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | cost-modeler | 0.1.7 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.4 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| e2e-test | 0.2.5 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
 | flow-architect | 0.6.4 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
 表中“✓”表示该插件已写入对应平台的市场清单，“—”表示未向该平台分发。是否分发只看事实源中的 `platforms` 显式开关；即使 CodeBuddy/WorkBuddy 支持回退读取 `.claude-plugin/plugin.json`，也不会在开关关闭时自动开启分发。
@@ -89,7 +89,7 @@ Google Antigravity 通过官方中心目录管理插件，第三方技能族插�
 - `artifact-chain-assistant`（`1.3.0`）：`git clone --branch artifact-chain-assistant-v1.3.0 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
 - `artifact-user-story`（`0.2.0`）：`git clone --branch v0.2.0 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
 - `cost-modeler`（`0.1.7`）：`git clone --branch cost-modeler-v0.1.7 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
-- `e2e-test`（`0.2.4`）：`git clone --branch v0.2.4 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `e2e-test`（`0.2.5`）：`git clone --branch v0.2.5 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
 - `flow-architect`（`0.6.4`）：`git clone --branch v0.6.4 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## 基础组件

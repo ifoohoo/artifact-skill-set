@@ -4,7 +4,7 @@
 
 Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder.
 
-**Marketplace version:** `20261130073011`
+**Marketplace version:** `20261204135128`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -71,7 +71,7 @@ git config --global --unset-all \
 | artifact-chain-assistant | 1.3.0 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
 | artifact-user-story | 0.2.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | cost-modeler | 0.1.7 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
-| e2e-test | 0.2.4 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
+| e2e-test | 0.2.5 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
 | flow-architect | 0.6.4 | `ifoohoo/flow-architect` | ✓ | — | ✓ | — |
 
 "✓" means the plugin is listed in that platform's manifest; "—" means it is not. The `platforms` field in the source is the sole explicit distribution switch; CodeBuddy/WorkBuddy's official fallback to `.claude-plugin/plugin.json` does not change distribution status.
@@ -87,7 +87,7 @@ Google Antigravity manages plugins through its official central directory. Third
 - `artifact-chain-assistant` (`1.3.0`): `git clone --branch artifact-chain-assistant-v1.3.0 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
 - `artifact-user-story` (`0.2.0`): `git clone --branch v0.2.0 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
 - `cost-modeler` (`0.1.7`): `git clone --branch cost-modeler-v0.1.7 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
-- `e2e-test` (`0.2.4`): `git clone --branch v0.2.4 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
+- `e2e-test` (`0.2.5`): `git clone --branch v0.2.5 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
 - `flow-architect` (`0.6.4`): `git clone --branch v0.6.4 https://github.com/ifoohoo/flow-architect.git ~/.gemini/config/plugins/flow-architect`
 
 ## Foundation components
