@@ -4,7 +4,7 @@
 
 Artifact workflow plugin marketplace for Claude Code, CodeBuddy/WorkBuddy, OpenAI Codex, Kimi Code, and Qoder.
 
-**Marketplace version:** `20261204135128`
+**Marketplace version:** `20261206183600`
 
 **Author:** 广州市风荷科技有限公司
 
@@ -68,7 +68,7 @@ git config --global --unset-all \
 
 | Plugin | Version | Source | Claude Code | CodeBuddy | Codex | Kimi Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| artifact-chain-assistant | 1.3.0 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
+| artifact-chain-assistant | 1.4.0 | `ifoohoo/artifact-chain-assistant` · [Docs](https://ifoohoo.github.io/artifact-chain-assistant-site/) | ✓ | ✓ | ✓ | ✓ |
 | artifact-user-story | 0.2.0 | `ifoohoo/artifact-user-story` | ✓ | — | ✓ | — |
 | cost-modeler | 0.1.7 | `ifoohoo/cost-modeler` | ✓ | — | ✓ | — |
 | e2e-test | 0.2.5 | `ifoohoo/e2e-test` | ✓ | ✓ | ✓ | — |
@@ -84,7 +84,7 @@ For Qoder, install skills-only plugins through the shared Claude marketplace man
 
 Google Antigravity manages plugins through its official central directory. Third-party skill-family plugins can be cloned directly from their release tag into `~/.gemini/config/plugins/<plugin-name>` for automatic host discovery:
 
-- `artifact-chain-assistant` (`1.3.0`): `git clone --branch artifact-chain-assistant-v1.3.0 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
+- `artifact-chain-assistant` (`1.4.0`): `git clone --branch artifact-chain-assistant-v1.4.0 https://github.com/ifoohoo/artifact-chain-assistant.git ~/.gemini/config/plugins/artifact-chain-assistant`
 - `artifact-user-story` (`0.2.0`): `git clone --branch v0.2.0 https://github.com/ifoohoo/artifact-user-story.git ~/.gemini/config/plugins/artifact-user-story`
 - `cost-modeler` (`0.1.7`): `git clone --branch cost-modeler-v0.1.7 https://github.com/ifoohoo/cost-modeler.git ~/.gemini/config/plugins/cost-modeler`
 - `e2e-test` (`0.2.5`): `git clone --branch v0.2.5 https://github.com/ifoohoo/e2e-test.git ~/.gemini/config/plugins/e2e-test`
@@ -97,7 +97,7 @@ The following published npm packages are part of the Artifact product line, but 
 | Foundation component | Published version | npm package | Git tag | Commit SHA | Related plugin | Role |
 | --- | --- | --- | --- | --- | --- | --- |
 | `agent-method-registry` | `0.3.3` | [agent-method-registry@0.3.3](https://www.npmjs.com/package/agent-method-registry/v/0.3.3) | [`agent-method-registry-v0.3.3`](https://github.com/ifoohoo/agent-method-registry/tree/agent-method-registry-v0.3.3) | [`9dc65db00a53a67099bc9cccb99534925f45228c`](https://github.com/ifoohoo/agent-method-registry/commit/9dc65db00a53a67099bc9cccb99534925f45228c) | `artifact-chain-assistant` | Deterministic method catalog resolution, provider verification, binding, and diagnostics library and CLI. Use this npm package directly for standalone registry work. artifact-chain-assistant has Registry-backed routing, but governs its own dependency version independently of this listing. |
-| `artifact-graph` | `1.3.0` | [artifact-graph@1.3.0](https://www.npmjs.com/package/artifact-graph/v/1.3.0) | [`artifact-graph-v1.3.0`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.3.0) | [`786da73eb42e9e38053a2b057c279fec98fa5095`](https://github.com/ifoohoo/artifact-graph/commit/786da73eb42e9e38053a2b057c279fec98fa5095) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
+| `artifact-graph` | `1.4.0` | [artifact-graph@1.4.0](https://www.npmjs.com/package/artifact-graph/v/1.4.0) | [`artifact-graph-v1.4.0`](https://github.com/ifoohoo/artifact-graph/tree/artifact-graph-v1.4.0) | [`c10f87a02722fb422afcc20c0daaf52b9b6ed7dd`](https://github.com/ifoohoo/artifact-graph/commit/c10f87a02722fb422afcc20c0daaf52b9b6ed7dd) | `artifact-chain-assistant` | Git-native artifact graph runtime and CLI for scanning, querying, validation, and version locks. Install this npm package in the target project. artifact-chain-assistant provides related workflow guidance and declares its own compatible runtime version. |
 
 ## About this marketplace
 
